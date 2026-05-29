@@ -47,7 +47,7 @@ I'm here to help you stay safe online.
 
 The project uses:
 
-```csharp
+csharp
 System.Media.SoundPlayer
 
 
@@ -74,7 +74,7 @@ User: Tell me about password safety
 Bot: Use strong passwords with letters, numbers, and symbols.
 ```
 
----
+
 
 ## 4. Random Responses
 
@@ -94,7 +94,6 @@ or
 Bot: Avoid downloading unknown email attachments.
 ```
 
----
 
 ## 5. Conversation Flow
 
@@ -112,8 +111,6 @@ User: Give me another tip
 Bot: Here is another tip:
 Avoid public WiFi for sensitive transactions.
 ```
-
----
 
 ## 6. Memory and Recall
 

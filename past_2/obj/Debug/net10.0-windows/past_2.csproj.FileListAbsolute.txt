@@ -1,0 +1,17 @@
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.Form1.resources
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.csproj.GenerateResource.cache
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.AssemblyInfoInputs.cache
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.AssemblyInfo.cs
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.csproj.CoreCompileInputs.cache
+C:\Users\nding\source\repos\past_2\bin\Debug\net10.0-windows\past_2.exe
+C:\Users\nding\source\repos\past_2\bin\Debug\net10.0-windows\past_2.deps.json
+C:\Users\nding\source\repos\past_2\bin\Debug\net10.0-windows\past_2.runtimeconfig.json
+C:\Users\nding\source\repos\past_2\bin\Debug\net10.0-windows\past_2.dll
+C:\Users\nding\source\repos\past_2\bin\Debug\net10.0-windows\past_2.pdb
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.dll
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\refint\past_2.dll
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.pdb
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\past_2.genruntimeconfig.cache
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\ref\past_2.dll
+C:\Users\nding\source\repos\past_2\obj\Debug\net10.0-windows\CyberGuardBot.MainForm.resources

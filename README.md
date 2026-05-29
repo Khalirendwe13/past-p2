@@ -198,7 +198,6 @@ CyberGuardBot
 └── messages.txt
 ```
 
----
 
 # How to Run the Project
 
@@ -206,7 +205,6 @@ CyberGuardBot
 
 Open the solution in Visual Studio.
 
----
 
 ## Step 2
 
@@ -216,19 +214,17 @@ Ensure the WAV greeting file is inside:
 resources/greeting.wav
 ```
 
----
 
 ## Step 3
 
 Build the solution.
 
----
+
 
 ## Step 4
 
 Run the application.
 
----
 
 # Example Interactions
 
@@ -240,7 +236,6 @@ User: Tell me about passwords
 Bot: Use strong passwords with letters, numbers, and symbols.
 ```
 
----
 
 ## Favourite Topic Memory
 
@@ -250,7 +245,6 @@ User: I'm interested in phishing
 Bot: Great! I'll remember that phishing awareness is your favourite topic.
 ```
 
----
 
 ## Follow-up Conversation
 
@@ -261,7 +255,6 @@ Bot: Here is another tip:
 Phishing scams often pretend to be banks or companies.
 ```
 
----
 
 # Object-Oriented Design
 

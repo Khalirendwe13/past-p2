@@ -16,7 +16,7 @@ The chatbot includes:
 * Error handling
 * Object-Oriented Programming principles
 
----
+
 
 # Features
 
@@ -32,7 +32,7 @@ The chatbot uses a modern Windows Forms interface with:
 * Memory tracking panel
 * Quick topics section
 
----
+
 
 ## 2. Voice Greeting
 
@@ -40,20 +40,20 @@ When the application launches, a WAV audio greeting automatically plays.
 
 Example greeting:
 
-```text
+```texst
 Hello! Welcome to the Cybersecurity Awareness Bot.
 I'm here to help you stay safe online.
-```
+
 
 The project uses:
 
 ```csharp
 System.Media.SoundPlayer
-```
+
 
 to play the audio file.
 
----
+
 
 ## 3. Keyword Recognition
 
